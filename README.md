@@ -4,8 +4,6 @@
 
 Final-year Computer Engineering student at Manisa Celal Bayar University, focused on software development, AI and process automation.
 
-Previously IT Intern at **Polinas (Yıldız Holding)**, where I digitized paper-based factory forms, automated workflows with Power Automate and worked on Power BI reporting.
-
 ## Projects
 - [Library Management Web App](https://github.com/yagizgokay/library-site-team35): Team project with Java, Spring Boot and PostgreSQL (in progress)
 - [Online Bookstore Test Engineering](https://github.com/yagizgokay/bookstore-testing-project): 108 tests, 100% statement and branch coverage
